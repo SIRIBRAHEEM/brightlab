@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.notebook-bg {
+  background-image:
+    linear-gradient(rgba(30, 42, 74, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 42, 74, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+::selection {
+  background: #ffd23f;
+}
